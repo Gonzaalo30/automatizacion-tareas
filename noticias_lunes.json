@@ -1,36 +1,36 @@
 {
-  "fecha_generacion": "2026-11-16T19:13:56.808964",
+  "fecha_generacion": "2026-11-23T20:50:33.831935",
   "dia_ejecucion": "Lunes 9:00 AM",
   "noticias_por_categoria": {
     "IA": [
       {
-        "titulo": "Grazing sheep in fields with solar arrays",
-        "enlace": "https://news.cornell.edu/stories/2026/10/sheep-grazing-solar-fields-offers-farmers-economic-ecological-gains",
+        "titulo": "\"Per ARM's Request, This Site Will Be Discontinued on 4 December 2026\"",
+        "enlace": "https://arm.jonpalmisc.com/",
         "fuente": "Hacker News",
-        "fecha": "Mon, 16 Nov 2026 17:27:46 +0000",
+        "fecha": "Mon, 23 Nov 2026 19:17:55 +0000",
         "categoria": "IA"
       },
       {
-        "titulo": "Jiff 1.0: A datetime library for Rust",
-        "enlace": "https://burntsushi.net/jiff/",
+        "titulo": "Nvidia Reinstates Jensen Huang as CEO",
+        "enlace": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
         "fuente": "Hacker News",
-        "fecha": "Mon, 16 Nov 2026 16:53:39 +0000",
+        "fecha": "Mon, 23 Nov 2026 14:00:18 +0000",
         "categoria": "IA"
       }
     ],
     "SEO": [
       {
-        "titulo": "When The WordPress Plugin Update Is The Security Risk: Why SEOs Should Pay Attention via @sejournal, @cshel",
-        "enlace": "https://www.searchenginejournal.com/when-the-wordpress-plugin-update-is-the-security-risk-why-seos-should-pay-attention/595622/",
+        "titulo": "I Blind-Tested 3 Gemini Models On Real SEO Questions – Neon Won 5 Of 6 via @sejournal, @marie_haynes",
+        "enlace": "https://www.searchenginejournal.com/blind-test-of-gemini-4-neon-vs-hydrogen-vs-3-8-flash-on-real-seo-questions-here-is-what-won-and-what-it-costs/598384/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 16 Nov 2026 15:00:34 +0000",
+        "fecha": "Mon, 23 Nov 2026 20:00:33 +0000",
         "categoria": "SEO"
       },
       {
-        "titulo": "ChatGPT Ads Vs. Google Search Ads: What Early Data Shows via @sejournal, @MattGSouthern",
-        "enlace": "https://www.searchenginejournal.com/chatgpt-ads-vs-google-search-ads-early-data/597125/",
+        "titulo": "Google Says Back Button Hijacking Policy Covers Social Visits via @sejournal, @MattGSouthern",
+        "enlace": "https://www.searchenginejournal.com/google-back-button-hijacking-policy-social-visits/598592/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 16 Nov 2026 13:00:58 +0000",
+        "fecha": "Mon, 23 Nov 2026 18:00:23 +0000",
         "categoria": "SEO"
       },
       {
@@ -51,31 +51,31 @@
     "SEO Local": [],
     "Marketing Digital": [
       {
-        "titulo": "Claude AI for marketing: How teams use it with HubSpot",
-        "enlace": "https://blog.hubspot.com/marketing/claude-for-marketing",
+        "titulo": "AI search volatility: What it means for your traffic",
+        "enlace": "https://blog.hubspot.com/marketing/ai-search-volatility",
         "fuente": "HubSpot Blog",
-        "fecha": "Mon, 16 Nov 2026 13:55:04 GMT",
+        "fecha": "Fri, 20 Nov 2026 13:30:06 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "AI influencers: What consumer sentiment data tells brands",
-        "enlace": "https://blog.hubspot.com/marketing/ai-influencers",
+        "titulo": "Claude Cowork skills: How they work and what to build",
+        "enlace": "https://blog.hubspot.com/marketing/claude-cowork-skills",
         "fuente": "HubSpot Blog",
-        "fecha": "Fri, 13 Nov 2026 13:45:04 GMT",
+        "fecha": "Thu, 19 Nov 2026 13:30:03 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "AI Sentiment and Accuracy: The Metric Your Visibility Dashboard Is Missing (and How to Calibrate for It)",
-        "enlace": "https://neilpatel.com/blog/ai-sentiment-and-accuracy/",
+        "titulo": "Keyword Ranking: How to Track and Improve SEO Performance",
+        "enlace": "https://neilpatel.com/blog/right-keywords-seo/",
         "fuente": "Neil Patel",
-        "fecha": "Fri, 13 Nov 2026 20:00:00 +0000",
+        "fecha": "Sat, 21 Nov 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "How to Increase Form Conversions and Generate More Leads",
-        "enlace": "https://neilpatel.com/blog/the-definitive-guide-to-lead-generation-form-optimization/",
+        "titulo": "Local SEO Checker: See Where You Rank on Google Maps at Every Point Around Your Business",
+        "enlace": "https://neilpatel.com/blog/local-seo-checker/",
         "fuente": "Neil Patel",
-        "fecha": "Wed, 11 Nov 2026 17:00:00 +0000",
+        "fecha": "Wed, 18 Nov 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       }
     ]
