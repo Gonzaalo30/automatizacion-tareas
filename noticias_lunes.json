@@ -1,36 +1,36 @@
 {
-  "fecha_generacion": "2026-11-23T20:50:33.831935",
+  "fecha_generacion": "2026-11-30T21:55:54.639972",
   "dia_ejecucion": "Lunes 9:00 AM",
   "noticias_por_categoria": {
     "IA": [
       {
-        "titulo": "\"Per ARM's Request, This Site Will Be Discontinued on 4 December 2026\"",
-        "enlace": "https://arm.jonpalmisc.com/",
+        "titulo": "Behringer shuts down its German development center after 37 Years",
+        "enlace": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
         "fuente": "Hacker News",
-        "fecha": "Mon, 23 Nov 2026 19:17:55 +0000",
+        "fecha": "Mon, 30 Nov 2026 20:35:08 +0000",
         "categoria": "IA"
       },
       {
-        "titulo": "Nvidia Reinstates Jensen Huang as CEO",
-        "enlace": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+        "titulo": "CrowdGPT – A Collaboratively Trained AI",
+        "enlace": "https://www.crowdgpt.net/",
         "fuente": "Hacker News",
-        "fecha": "Mon, 23 Nov 2026 14:00:18 +0000",
+        "fecha": "Mon, 30 Nov 2026 19:48:01 +0000",
         "categoria": "IA"
       }
     ],
     "SEO": [
       {
-        "titulo": "I Blind-Tested 3 Gemini Models On Real SEO Questions – Neon Won 5 Of 6 via @sejournal, @marie_haynes",
-        "enlace": "https://www.searchenginejournal.com/blind-test-of-gemini-4-neon-vs-hydrogen-vs-3-8-flash-on-real-seo-questions-here-is-what-won-and-what-it-costs/598384/",
+        "titulo": "Google’s 10-Q Says CPCs Rose 4% – One Advertiser Says Costs Tripled via @sejournal, @gregjarboe",
+        "enlace": "https://www.searchenginejournal.com/googles-10-q-says-cpcs-rose-4-one-advertiser-says-costs-tripled/598148/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 23 Nov 2026 20:00:33 +0000",
+        "fecha": "Mon, 30 Nov 2026 20:00:19 +0000",
         "categoria": "SEO"
       },
       {
-        "titulo": "Google Says Back Button Hijacking Policy Covers Social Visits via @sejournal, @MattGSouthern",
-        "enlace": "https://www.searchenginejournal.com/google-back-button-hijacking-policy-social-visits/598592/",
+        "titulo": "Google Wants Discover To Cover Topics No One Has Written About via @sejournal, @MattGSouthern",
+        "enlace": "https://www.searchenginejournal.com/google-ai-discover-roadmap/599487/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 23 Nov 2026 18:00:23 +0000",
+        "fecha": "Mon, 30 Nov 2026 18:57:17 +0000",
         "categoria": "SEO"
       },
       {
@@ -51,31 +51,31 @@
     "SEO Local": [],
     "Marketing Digital": [
       {
-        "titulo": "AI search volatility: What it means for your traffic",
-        "enlace": "https://blog.hubspot.com/marketing/ai-search-volatility",
+        "titulo": "AEO content strategy: How we brief writers differently",
+        "enlace": "https://blog.hubspot.com/marketing/aeo-content-strategy",
         "fuente": "HubSpot Blog",
-        "fecha": "Fri, 20 Nov 2026 13:30:06 GMT",
+        "fecha": "Mon, 30 Nov 2026 14:30:02 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "Claude Cowork skills: How they work and what to build",
-        "enlace": "https://blog.hubspot.com/marketing/claude-cowork-skills",
+        "titulo": "CRM for political campaigns: Key terms and FAQs answered",
+        "enlace": "https://blog.hubspot.com/marketing/crm-for-political-campaigns",
         "fuente": "HubSpot Blog",
-        "fecha": "Thu, 19 Nov 2026 13:30:03 GMT",
+        "fecha": "Tue, 24 Nov 2026 19:40:04 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "Keyword Ranking: How to Track and Improve SEO Performance",
-        "enlace": "https://neilpatel.com/blog/right-keywords-seo/",
+        "titulo": "How Does Substack Work? A Beginner’s Guide",
+        "enlace": "https://neilpatel.com/blog/substack/",
         "fuente": "Neil Patel",
-        "fecha": "Sat, 21 Nov 2026 20:00:00 +0000",
+        "fecha": "Wed, 25 Nov 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "Local SEO Checker: See Where You Rank on Google Maps at Every Point Around Your Business",
-        "enlace": "https://neilpatel.com/blog/local-seo-checker/",
+        "titulo": "Ubersuggest vs. Semrush vs. Ahrefs: Which SEO Tool Is Best?",
+        "enlace": "https://neilpatel.com/blog/ubersuggest-vs-semrush/",
         "fuente": "Neil Patel",
-        "fecha": "Wed, 18 Nov 2026 20:00:00 +0000",
+        "fecha": "Mon, 23 Nov 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       }
     ]
