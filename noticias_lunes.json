@@ -1,36 +1,36 @@
 {
-  "fecha_generacion": "2026-12-07T22:27:15.122842",
+  "fecha_generacion": "2026-12-15T06:03:38.527438",
   "dia_ejecucion": "Lunes 9:00 AM",
   "noticias_por_categoria": {
     "IA": [
       {
-        "titulo": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "enlace": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+        "titulo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "enlace": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
         "fuente": "Hacker News",
-        "fecha": "Mon, 07 Dec 2026 21:06:26 +0000",
+        "fecha": "Tue, 15 Dec 2026 00:41:50 +0000",
         "categoria": "IA"
       },
       {
-        "titulo": "Thank You HN: Six Years of Mathematics",
-        "enlace": "https://news.ycombinator.com/item?id=50798828",
+        "titulo": "Skydive",
+        "enlace": "https://openai.com/index/meet-skydive/",
         "fuente": "Hacker News",
-        "fecha": "Mon, 07 Dec 2026 18:46:09 +0000",
+        "fecha": "Mon, 14 Dec 2026 19:02:44 +0000",
         "categoria": "IA"
       }
     ],
     "SEO": [
       {
-        "titulo": "Google Ads To Pause Shopping Ads In Italy On December 16 via @sejournal, @brookeosmundson",
-        "enlace": "https://www.searchenginejournal.com/google-ads-to-pause-shopping-ads-in-italy-on-december-16/600529/",
+        "titulo": "AI Assistants Told Shoppers To Wait For A Sale, Lovesac Says via @sejournal, @MattGSouthern",
+        "enlace": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 07 Dec 2026 20:58:04 +0000",
+        "fecha": "Tue, 15 Dec 2026 00:24:26 +0000",
         "categoria": "SEO"
       },
       {
-        "titulo": "Forget Google Zero, The Real Threat Is Discover Zero",
-        "enlace": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+        "titulo": "State Of Agentic AEO For 2027: What’s Scaling & What’s Stalling via @sejournal, @hethr_campbell",
+        "enlace": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 07 Dec 2026 20:00:30 +0000",
+        "fecha": "Mon, 14 Dec 2026 21:43:42 +0000",
         "categoria": "SEO"
       },
       {
@@ -51,31 +51,31 @@
     "SEO Local": [],
     "Marketing Digital": [
       {
-        "titulo": "AI agent integrations: How to connect, sync, and monitor",
-        "enlace": "https://blog.hubspot.com/marketing/ai-agent-integrations",
+        "titulo": "Grounding AI: What it is and why marketers should care",
+        "enlace": "https://blog.hubspot.com/marketing/grounding-ai",
         "fuente": "HubSpot Blog",
-        "fecha": "Mon, 07 Dec 2026 16:00:02 GMT",
+        "fecha": "Mon, 14 Dec 2026 15:50:02 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "Keywords vs. prompts: Why they measure different things",
-        "enlace": "https://blog.hubspot.com/marketing/keywords-vs-prompts",
+        "titulo": "How to create advanced marketing performance reports in HubSpot",
+        "enlace": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
         "fuente": "HubSpot Blog",
-        "fecha": "Mon, 07 Dec 2026 15:35:02 GMT",
+        "fecha": "Mon, 14 Dec 2026 15:35:01 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "What Is a Marketing Engineer & How Are They Reshaping Marketing in 2027",
-        "enlace": "https://neilpatel.com/blog/what-is-a-marketing-engineer/",
+        "titulo": "How to Get Your Videos on TikTok’s For You Page (FYP)",
+        "enlace": "https://neilpatel.com/blog/tiktok-fyp-2/",
         "fuente": "Neil Patel",
-        "fecha": "Mon, 07 Dec 2026 20:00:00 +0000",
+        "fecha": "Mon, 14 Dec 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "The Authority Paradox: How Smaller Brands Can Win the Game of GEO",
-        "enlace": "https://neilpatel.com/blog/smaller-brands-geo/",
+        "titulo": "Track a Subdomain or Subfolder: SEO Data for Just One Section of Your Site",
+        "enlace": "https://neilpatel.com/blog/track-subdomain-subfolder-seo/",
         "fuente": "Neil Patel",
-        "fecha": "Wed, 02 Dec 2026 20:00:00 +0000",
+        "fecha": "Fri, 11 Dec 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       }
     ]
