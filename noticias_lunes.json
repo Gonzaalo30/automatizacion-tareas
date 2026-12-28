@@ -1,36 +1,36 @@
 {
-  "fecha_generacion": "2026-12-21T18:35:32.952586",
+  "fecha_generacion": "2026-12-28T19:43:16.632754",
   "dia_ejecucion": "Lunes 9:00 AM",
   "noticias_por_categoria": {
     "IA": [
       {
-        "titulo": "Pi Roam",
-        "enlace": "https://pi.dev/roam",
+        "titulo": "Claymation with Three.js",
+        "enlace": "https://github.com/fournarin/claymation",
         "fuente": "Hacker News",
-        "fecha": "Mon, 21 Dec 2026 17:05:56 +0000",
+        "fecha": "Mon, 28 Dec 2026 16:52:49 +0000",
         "categoria": "IA"
       },
       {
-        "titulo": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "enlace": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "titulo": "Major breach of Ansible's official registry",
+        "enlace": "https://lava.security/blog/ansible-galaxy-compromise",
         "fuente": "Hacker News",
-        "fecha": "Mon, 21 Dec 2026 15:50:02 +0000",
+        "fecha": "Mon, 28 Dec 2026 17:00:54 +0000",
         "categoria": "IA"
       }
     ],
     "SEO": [
       {
-        "titulo": "WordPress SEO Checklist For 2027 – 14 Steps Before You Launch via @sejournal, @MattGSouthern",
-        "enlace": "https://www.searchenginejournal.com/wordpress-seo/site-launch-checklist/",
+        "titulo": "Essential WordPress Plugins Worth Installing In 2027 via @sejournal, @martinibuster",
+        "enlace": "https://www.searchenginejournal.com/essential-wordpress-plugins-worth-installing-in-2027/599502/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 21 Dec 2026 18:00:46 +0000",
+        "fecha": "Mon, 28 Dec 2026 18:00:16 +0000",
         "categoria": "SEO"
       },
       {
-        "titulo": "Smart Bidding Needs Clean Conversion Data – 6 Checks Before You Switch via @sejournal, @timothyjjensen",
-        "enlace": "https://www.searchenginejournal.com/smart-bidding-needs-clean-conversion-data-6-checks-before-you-switch/597982/",
+        "titulo": "Google Ads Guide: How To Set Up, Run, And Optimize Campaigns via @sejournal, @brookeosmundson",
+        "enlace": "https://www.searchenginejournal.com/google-ads-guide-how-to-set-up-run-and-optimize-campaigns/568028/",
         "fuente": "Search Engine Journal",
-        "fecha": "Mon, 21 Dec 2026 15:00:35 +0000",
+        "fecha": "Mon, 28 Dec 2026 15:00:13 +0000",
         "categoria": "SEO"
       },
       {
@@ -51,31 +51,31 @@
     "SEO Local": [],
     "Marketing Digital": [
       {
-        "titulo": "Content chunking explained: Writing for AI and search",
-        "enlace": "https://blog.hubspot.com/marketing/chunking-in-ai",
+        "titulo": "How to build AI agents without coding",
+        "enlace": "https://blog.hubspot.com/marketing/build-ai-agents-without-coding",
         "fuente": "HubSpot Blog",
-        "fecha": "Mon, 21 Dec 2026 14:30:01 GMT",
+        "fecha": "Mon, 28 Dec 2026 14:10:02 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "How to recover “not provided” keywords in Google Analytics",
-        "enlace": "https://blog.hubspot.com/marketing/how-to-unlock-not-provided-keywords-in-google-analytics",
+        "titulo": "7 email automation workflows to set up in HubSpot",
+        "enlace": "https://blog.hubspot.com/marketing/email-automation-workflows",
         "fuente": "HubSpot Blog",
-        "fecha": "Mon, 21 Dec 2026 14:25:01 GMT",
+        "fecha": "Mon, 28 Dec 2026 13:50:01 GMT",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "How to Find Old Tweets in 2027",
-        "enlace": "https://neilpatel.com/blog/old-tweets/",
+        "titulo": "Reddit Goes Logged-In Only: What This Means for Marketers",
+        "enlace": "https://neilpatel.com/blog/reddit-logged-in-only/",
         "fuente": "Neil Patel",
-        "fecha": "Fri, 18 Dec 2026 20:00:00 +0000",
+        "fecha": "Wed, 23 Dec 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       },
       {
-        "titulo": "How to Perform a Reverse Video Search in the AI Search Era",
-        "enlace": "https://neilpatel.com/blog/reverse-video-search/",
+        "titulo": "What to Learn from ChatGPT’s Attribution Wakeup Call",
+        "enlace": "https://neilpatel.com/blog/chatgpt-ai-attribution-error/",
         "fuente": "Neil Patel",
-        "fecha": "Wed, 16 Dec 2026 20:00:00 +0000",
+        "fecha": "Mon, 21 Dec 2026 20:00:00 +0000",
         "categoria": "Marketing Digital"
       }
     ]
